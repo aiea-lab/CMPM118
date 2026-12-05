@@ -58,6 +58,8 @@ For your final onboarding task, you will interview with the project(s) that you 
 
 ### SLuG — Schema Logical Guidance — Vision; NLP; Symbolic + Logic + Human-centered
 
+**Not currently recruiting from Fall 2026**
+
 **Tags:** Vision-language models, multimodal AI, visual question answering, insufficient visual information, camera guidance, logical schemas, accessibility, and trustworthy AI.
 
 **Project Lead:** Sijia Zhong — [szhong16@ucsc.edu](mailto:szhong16@ucsc.edu)
