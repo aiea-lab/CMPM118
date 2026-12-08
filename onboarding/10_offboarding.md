@@ -26,6 +26,8 @@ For your final onboarding task, you will interview with the project(s) that you 
 
 ### Automated Ontology and Knowledge Graph Construction — NLP; Symbolic + Logic + Human-centered
 
+**Not currently recruiting from Fall 2026**
+
 **Tags:** Knowledge graphs, ontology construction, information extraction, neuro-symbolic AI, legal AI, natural language processing, case retrieval, and recommendation systems.
 
 **Project Lead:** Olivia Peiyu Wang — [pwang95@ucsc.edu](mailto:pwang95@ucsc.edu)
