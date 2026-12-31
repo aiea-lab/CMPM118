@@ -99,6 +99,7 @@ Please comment or open a pull request if any of this information is out of date.
     - [ ]  Continue from [step 3] onwards
   - [ ]  Create a pull request to merge into master.  See more here: [Creating a pull request - GitHub Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
   - [ ]  (For `forked` repo) Create a pull request to merge into master.
+  - Note: your pull requests will be merged by the end of the quarter once you finish all 10 tasks.  
 - [ ]  Add the group google calendar: [google calendar](https://calendar.google.com/calendar/u/0?cid=Y19iMzYxYWYyZGVjZDA4ZmE4MWFlZTkyMjMxNjNlMGU5NWMxNDU2MmRkOGZmZDMxYWZhNWRjYzY5MmZiOTgzOTVkQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
 - [ ]  Make sure you can access the [group google drive:](https://drive.google.com/drive/folders/14KZ_JnDH_bNm5lx2XlGXVn42W1TMObro?usp=drive_link)
 
