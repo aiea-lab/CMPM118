@@ -1,6 +1,14 @@
-# Task 10: Project Interviews
+# Task 10: Project Interviews 
 
-For your final onboarding task, you will interview with the project(s) that you are interested in joining.
+For your final onboarding task, you will finish the onboarding process and interview with the project(s) that you are interested in joining.
+
+## Complete Group Onboarding
+- [ ] Check on your pull request for the group website from task 1. If you are joining the lab, you should move your file from `content/auditor` to `content/member`.
+- [ ] Remove yourself from the [aiea-auditors](https://groups.google.com/a/ucsc.edu/g/aiea-auditors-group) mailing list and request to be added to your appropriate group mailing list: 
+  - Undergrads: https://groups.google.com/a/ucsc.edu/g/aiea-undergrads-group
+  - Masters: https://groups.google.com/a/ucsc.edu/g/aiea-ms-group
+- [ ] *After* you complete the interviews (see below); rank your projects using the google form (link TBD).
+- [ ] Ask for the appropriate role (either `undergrad` or `masters`) on discord.  
 
 ## Interview Instructions
 
