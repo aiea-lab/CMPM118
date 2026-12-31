@@ -22,7 +22,7 @@ Please comment or open a pull request if any of this information is out of date.
   - [ ]  Ask any questions to @leilani9567 on discord
   - [ ]  Feel free to add suggestions in comments
 - [ ] Get added to the group [Notion](https://app.notion.com/invite/6d00213ee462ce431deae8a7ad45edfc03bd44c0)
-- [ ] Add yourself to the members database:
+- [ ] Add yourself to the Notion members database:
   [Members](https://www.notion.so/16e0927aad754d5b996ca393d231ac08?pvs=21)
   - [ ]  Choose the template that corresponds to your level
     (undergrad, MS or PhD) and fill out the information in the
@@ -46,6 +46,9 @@ Please comment or open a pull request if any of this information is out of date.
       view: 
   - [ ]  Optional: Give yourself an informative emoji.  (This is the
     most fun part).
+- [ ] Fill out the [Quarterly Intake Form](https://app.notion.com/p/aiea/2d2c03a14c2c818f851bc3449b5811e0?pvs=106).
+  - Make sure you are logged into Notion.
+  - For your project, add `Auditors (onboarding)`: [project page link](https://app.notion.com/p/aiea/Auditors-Onboarding-447c03a14c2c806984b1e803ed2972ee?v=e149c8e5348547d9ab7e3360de21d57c&source=copy_link)
 - [ ]  Join the [Lab Discord](https://discord.gg/HFtPdvXgu)
   - [ ]  Change your nickname to your name
   - [ ] Introduce yourself and ask for the appropriate role. New undergraduate
